@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I’m Mustapha Barmo
 
-<!--
-**mustaphabarmo/mustaphabarmo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer building web and mobile applications focused on real-world systems and scalable products.
 
-Here are some ideas to get you started:
+Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Frontend: React, Next.js, React Native, HTML, CSS, Tailwind
+- Backend: PHP, MySQL
+- Tools: TypeScript, Redux, Vite, Postman, Git
+
+Links
+
+- Portfolio: https://portfolio-ldsqx795u-mustapha-barmos-projects.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/mustaphabarmo
+
+ Top Projects
+
+- Ryde9ja: https://ryde9ja.com/  
+  Ride-hailing and delivery platform
+
+- Kumail App: http://kumail.com.ng/  
+  Microfinance platform for financial services and service providers
