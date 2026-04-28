@@ -15,8 +15,5 @@ Links
 
  Top Projects
 
-- Ryde9ja: https://ryde9ja.com/  
-  Ride-hailing and delivery platform
-
 - Kumail App: http://kumail.com.ng/  
   Microfinance platform for financial services and service providers
